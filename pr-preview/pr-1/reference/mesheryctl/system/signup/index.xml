@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>mesheryctl-system-signup on Documentation</title><link>/docs-preview/pr-preview/pr-1/reference/mesheryctl/system/signup/</link><description>Recent content in mesheryctl-system-signup on Documentation</description><generator>Hugo</generator><language>en</language><atom:link href="/docs-preview/pr-preview/pr-1/reference/mesheryctl/system/signup/index.xml" rel="self" type="application/rss+xml"/><item><title>mesheryctl-system-signup-resend</title><link>/docs-preview/pr-preview/pr-1/reference/mesheryctl/system/signup/resend/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs-preview/pr-preview/pr-1/reference/mesheryctl/system/signup/resend/</guid><description>&lt;h1 id="mesheryctl-system-signup-resend"&gt;
+	mesheryctl system signup resend
+&lt;/h1&gt;
+&lt;p&gt;Resend the verification code for a pending sign-up&lt;/p&gt;
+&lt;h2 id="synopsis"&gt;
+	Synopsis
+&lt;/h2&gt;
+&lt;p&gt;Request a new six-digit verification code for a pending sign-up, respecting cooldown and resend limits.&lt;/p&gt;
+&lt;pre class='codeblock-pre'&gt;
+&lt;div class='codeblock'&gt;
+&lt;div class='clipboardjs'&gt;
+mesheryctl system signup resend [flags]
+
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/pre&gt; 
+&lt;h2 id="examples"&gt;
+	Examples
+&lt;/h2&gt;
+&lt;p&gt;Resend the verification code for the only pending sign-up.&lt;/p&gt;
+&lt;pre class='codeblock-pre'&gt;
+&lt;div class='codeblock'&gt;
+&lt;div class='clipboardjs'&gt;
+mesheryctl system signup resend -o json
+
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/pre&gt; 
+&lt;p&gt;Resend the verification code for a specific sign-up ID.&lt;/p&gt;
+&lt;pre class='codeblock-pre'&gt;
+&lt;div class='codeblock'&gt;
+&lt;div class='clipboardjs'&gt;
+mesheryctl system signup resend --signup-id 00000000-0000-0000-0000-000000000000 -o json
+
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/pre&gt; 
+&lt;h2 id="options"&gt;
+	Options
+&lt;/h2&gt;
+&lt;pre class='codeblock-pre'&gt;
+&lt;div class='codeblock'&gt;
+ -h, --help help for resend
+ -o, --output-format string output format (json)
+ --signup-id string sign-up ID returned by 'system signup start' (optional when only one sign-up is pending)
+
+&lt;/div&gt;
+&lt;/pre&gt;
+&lt;h2 id="options-inherited-from-parent-commands"&gt;
+	Options inherited from parent commands
+&lt;/h2&gt;
+&lt;pre class='codeblock-pre'&gt;
+&lt;div class='codeblock'&gt;
+ --config string path to config file (default "~/.meshery/config.yaml")
+ -c, --context string (optional) temporarily change the current context.
+ -v, --verbose verbose output
+ -y, --yes (optional) assume yes for user interactive prompts.
+
+&lt;/div&gt;
+&lt;/pre&gt;
+&lt;h2 id="see-also"&gt;
+	See Also
+&lt;/h2&gt;
+&lt;p&gt;Go back to &lt;a href="/docs-preview/pr-preview/pr-1/reference/mesheryctl/"&gt;command reference index&lt;/a&gt;, if you want to add content manually to the CLI documentation, please refer to the &lt;a href="/docs-preview/pr-preview/pr-1/project/contributing/cli/cli/#documenting"&gt;instruction&lt;/a&gt; for guidance.&lt;/p&gt;</description></item><item><title>mesheryctl-system-signup-start</title><link>/docs-preview/pr-preview/pr-1/reference/mesheryctl/system/signup/start/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs-preview/pr-preview/pr-1/reference/mesheryctl/system/signup/start/</guid><description>&lt;h1 id="mesheryctl-system-signup-start"&gt;
+	mesheryctl system signup start
+&lt;/h1&gt;
+&lt;p&gt;Start account sign-up and save pending verification state&lt;/p&gt;
+&lt;h2 id="synopsis"&gt;
+	Synopsis
+&lt;/h2&gt;
+&lt;p&gt;Start creating an account on a remote provider without entering an interactive verification loop.&lt;/p&gt;
+&lt;p&gt;The command solves the proof-of-work challenge, generates a PKCE pair, submits the sign-up request,
+saves the pending sign-up state locally at 0600 (without storing the password) bound to the active
+Meshery context, and exits so a subsequent &amp;lsquo;mesheryctl system signup verify&amp;rsquo; or &amp;lsquo;resend&amp;rsquo; call can
+finish sign-up. Verification refuses to write a token into any other context.&lt;/p&gt;</description></item><item><title>mesheryctl-system-signup-verify</title><link>/docs-preview/pr-preview/pr-1/reference/mesheryctl/system/signup/verify/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs-preview/pr-preview/pr-1/reference/mesheryctl/system/signup/verify/</guid><description>&lt;h1 id="mesheryctl-system-signup-verify"&gt;
+	mesheryctl system signup verify
+&lt;/h1&gt;
+&lt;p&gt;Verify a pending account sign-up with a six-digit code&lt;/p&gt;
+&lt;h2 id="synopsis"&gt;
+	Synopsis
+&lt;/h2&gt;
+&lt;p&gt;Verify a pending sign-up started with &amp;lsquo;mesheryctl system signup start&amp;rsquo; and save the minted API token.&lt;/p&gt;
+&lt;p&gt;Tokens are written only to the Meshery context and token file that started the sign-up; if another
+context is active or its token assignment changed, switch back (or pass &amp;ndash;context/-c / use
+&amp;lsquo;mesheryctl system token set&amp;rsquo;) before verifying.&lt;/p&gt;</description></item></channel></rss>

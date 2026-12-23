@@ -1,0 +1,323 @@
+# Google Cloud Platform
+
+> Google Cloud Platform, offered by Google, is a suite of cloud computing services that provides a series of modular cloud services including computing, data storage, data analytics and machine learning, alongside a set of management tools.
+
+---
+
+LLMS index: [llms.txt](/docs-preview/pr-preview/pr-1/llms.txt)
+
+---
+
+- **Category:** Provisioning / Cloud Provider
+
+## Components (216)
+
+The Meshery model for Google Cloud Platform supports the following components.
+
+- gcp-ai-platform
+- gcp-migrate-for-anthos
+- gcp-cloud-generic
+- gcp-cloud-code
+- gcp-identity-and-access-management
+- gcp-advanced-agent-modeling
+- gcp-compute-engine
+- gcp-transfer
+- gcp-quantum-engine
+- gcp-anthos-service-mesh
+- gcp-quotas
+- gcp-cloud-armor
+- gcp-game-servers
+- gcp-filestore
+- gcp-cloud-routes
+- gcp-web-risk
+- gcp-certificate-authority-service
+- gcp-cloud-sql
+- gcp-runtime-config
+- gcp-datapol
+- gcp-data-loss-prevention-api
+- gcp-cloud-audit-logs
+- gcp-dialogflow
+- gcp-security-command-center
+- gcp-bigtable
+- gcp-premium-network-tier
+- gcp-private-connectivity
+- gcp-anthos
+- gcp-connectors
+- gcp-project
+- gcp-security
+- gcp-cloud-natural-language-api
+- gcp-bigquery
+- gcp-cloud-asset-inventory
+- gcp-cloud-endpoints
+- gcp-launcher
+- gcp-data-labeling
+- gcp-phishing-protection
+- gcp-container-registry
+- gcp-cloud-spanner
+- gcp-dialogflow-insights
+- gcp-cloud-build
+- gcp-financial-services-marketplace
+- gcp-ai-platform-unified
+- gcp-cloud-nat
+- gcp-traffic-director
+- gcp-tensorflow-enterprise
+- gcp-cloud-scheduler
+- gcp-document-ai
+- gcp-datastream
+- gcp-automl-video-intelligence
+- gcp-tools-for-powershell
+- gcp-contact-center-ai
+- gcp-os-patch-management
+- gcp-batch
+- gcp-app-engine
+- gcp-producer-portal
+- gcp-security-health-advisor
+- gcp-dataprep
+- gcp-stream-suite
+- gcp-eventarc
+- gcp-cloud-translation-api
+- gcp-agent-assist
+- gcp-google-kubernetes-engine
+- gcp-transfer-appliance
+- gcp-firestore
+- gcp-data-catalog
+- gcp-private-service-connect
+- gcp-secret-manager
+- gcp-cloud-tpu
+- gcp-cloud-hsm
+- gcp-trace
+- gcp-onboarding
+- gcp-cloud-network
+- gcp-fleet-engine
+- gcp-workload-identity-pool
+- gcp-automl-tables
+- gcp-security-key-enforcement
+- gcp-cloud-composer
+- gcp-api-monetization
+- gcp-automl-translation
+- gcp-user-preferences
+- gcp-retail-api
+- gcp-cloud-api-gateway
+- gcp-early-access-center
+- gcp-partner-portal
+- gcp-partner-interconnect
+- gcp-connectivity-test
+- gcp-home
+- gcp-data-transfer
+- gcp-cloud-for-marketing
+- gcp-error-reporting
+- gcp-stackdriver
+- gcp-access-context-manager
+- gcp-iot-core
+- gcp-apigee-sense
+- gcp-local-ssd
+- gcp-vmware-engine
+- gcp-container-optimized-os
+- gcp-key-management-service
+- gcp-cloud-inference-api
+- gcp-vertexai
+- gcp-cloud-optimization-ai
+- gcp-gce-systems-management
+- gcp-pubsub
+- gcp-developer-portal
+- gcp-cloud-router
+- gcp-cloud-logging
+- gcp-workflows
+- gcp-dataflow
+- gcp-network-security
+- gcp-managed-service-for-microsoft-active-directory
+- gcp-data-studio
+- gcp-cloud-jobs-api
+- gcp-dialogflow-cx
+- gcp-os-inventory-management
+- gcp-catalog
+- gcp-risk-manager
+- gcp-configuration-management
+- gcp-network-connectivity-center
+- gcp-cloud-vision-api
+- gcp-persistent-disk
+- gcp-cloud-ekm
+- gcp-virtual-private-cloud
+- gcp-gke-on-prem
+- gcp-free-trial
+- gcp-network-intelligence-center
+- gcp-cloud-load-balancing
+- gcp-cloud-vpn
+- gcp-permissions
+- gcp-web-security-scanner
+- gcp-cloud-healthcare-api
+- gcp-cloud-shell
+- gcp-beyondcorp
+- gcp-cloud-monitoring
+- gcp-database-migration-service
+- gcp-cloud-run-for-anthos
+- gcp-identity-aware-proxy
+- gcp-my-cloud
+- gcp-media-translation-api
+- gcp-iot-edge
+- gcp-performance-dashboard
+- gcp-genomics
+- gcp-support
+- gcp-datastore
+- gcp-google-maps-platform
+- gcp-administration
+- gcp-api-analytics
+- gcp-data-layers
+- gcp-analytics-hub
+- gcp-cloud-ops
+- gcp-cloud-optimization-ai---fleet-routing-api
+- gcp-cloud-cdn
+- gcp-bare-metal-solutions
+- gcp-policy-analyzer
+- gcp-migrate-for-compute-engine
+- gcp-billing
+- gcp-standard-network-tier
+- gcp-cloud-healthcare-marketplace
+- gcp-kuberun
+- gcp-cloud-domains
+- gcp-network-tiers
+- gcp-identity-platform
+- gcp-release-notes
+- gcp-advanced-solutions-lab
+- gcp-ai-hub
+- gcp-cloud-test-lab
+- gcp-os-configuration-management
+- gcp-looker
+- gcp-artifact-registry
+- gcp-memorystore
+- gcp-dataproc
+- gcp-speech-to-text
+- gcp-cloud-storage
+- gcp-asset-inventory
+- gcp-debugger
+- gcp-cloud-gpu
+- gcp-automl
+- gcp-cloud-tasks
+- gcp-cloud-media-edge
+- gcp-real-world-insights
+- gcp-cloud-run
+- gcp-certificate-manager
+- gcp-network-topology
+- gcp-dataproc-metastore
+- gcp-cloud-data-fusion
+- gcp-cloud-ids
+- gcp-cloud-apis
+- gcp-datalab
+- gcp-cloud-dns
+- gcp-cloud-external-ip-addresses
+- gcp-automl-vision
+- gcp-apigee-api-platform
+- gcp-service-discovery
+- gcp-cloud-functions
+- gcp-datashare
+- gcp-cloud-firewall-rules
+- gcp-data-qna
+- gcp-binary-authorization
+- gcp-anthos-config-management
+- gcp-api
+- gcp-cloud-security-scanner
+- gcp-cloud-interconnect
+- gcp-automl-natural-language
+- gcp-text-to-speech
+- gcp-recommendations-ai
+- gcp-video-intelligence-api
+- gcp-cloud-deploy
+- gcp-key-access-justifications
+- gcp-cloud-deployment-manager
+- gcp-visual-inspection
+- gcp-dataplex
+- gcp-healthcare-nlp-api
+- gcp-assured-workloads
+- gcp-google-cloud-marketplace
+- gcp-profiler
+
+## What are Meshery Models and Components?
+
+Meshery Models and Components represent the fundamental building blocks of your infrastructure. Use them to define the structure and configuration of your infrastructure and deployments by incorporating their use into a Design. Think of Designs as blueprints or templates that encapsulate everything from network configurations to service definitions.
+
+Learn more about [Models](/docs-preview/pr-preview/pr-1/concepts/logical/models/), [Components](/docs-preview/pr-preview/pr-1/concepts/logical/components/), [Relationships](/docs-preview/pr-preview/pr-1/concepts/logical/relationships/), and [Designs](/docs-preview/pr-preview/pr-1/concepts/logical/designs/).
+
+## What is the Meshery Registry
+
+The Meshery Registry is a vital component within Meshery, serving as a centralized repository for managing a diverse range of cloud and cloud native resources. It stores and organizes crucial information such as models, categories, components, and relationships, enabling efficient interaction and utilization of these resources within the Meshery ecosystem. You can conveniently access and manage registry data through Meshery UI, and through Meshery CLI ([mesheryctl registry](/docs-preview/pr-preview/pr-1/reference/mesheryctl/registry/)).
+
+Learn more about the [Registry](/docs-preview/pr-preview/pr-1/concepts/logical/registry/).
+
+## Designs containing Google Cloud Platform
+
+- [STRATOS v2 : Geo-Distributed AI Workload Platform](https://meshery.io/catalog/deployment/stratos-v2-geo-distributed-ai-workload-platform-9df3db05-520e-437e-8944-1027a4f819a6)
+- [Online Boutique](https://meshery.io/catalog/deployment/online-boutique-e79ebaa2-06f1-498b-8307-c434a8911b18)
+- [Prometheus dummy exporter](https://meshery.io/catalog/observability/prometheus-dummy-exporter-4fe5b8f3-d8c7-487c-9860-bc7cb8674d48)
+- [Autoscaling based on Metrics in GKE](https://meshery.io/catalog/scaling/autoscaling-based-on-metrics-in-gke-35ecff6c-41f5-400b-92c4-f959dd23ee15)
+- [gke-online-serving-single-gpu](https://meshery.io/catalog/scaling/gke-online-serving-single-gpu-c0db1f13-46e8-481f-b5b5-27b6d2e0b74d)
+
+## Related Models in Provisioning
+
+- [Accurate](/docs-preview/pr-preview/pr-1/extensions/models/accurate/)
+- [Akri](/docs-preview/pr-preview/pr-1/extensions/models/akri/)
+- [Amazon Web Services](/docs-preview/pr-preview/pr-1/extensions/models/aws/)
+- [AMD GPU](/docs-preview/pr-preview/pr-1/extensions/models/amd-gpu/)
+- [APISIX](/docs-preview/pr-preview/pr-1/extensions/models/apisix/)
+- [Athenz](/docs-preview/pr-preview/pr-1/extensions/models/athenz/)
+- [AWS Applilcation Autoscaling](/docs-preview/pr-preview/pr-1/extensions/models/aws-applicationautoscaling-controller/)
+- [AWS EC2](/docs-preview/pr-preview/pr-1/extensions/models/aws-ec2-controller/)
+- [AWS Elastic Container Registry](/docs-preview/pr-preview/pr-1/extensions/models/aws-ecr-controller/)
+- [AWS Elastic Container Service](/docs-preview/pr-preview/pr-1/extensions/models/aws-ecs-controller/)
+- [AWS MemoryDB for Redis](/docs-preview/pr-preview/pr-1/extensions/models/aws-memorydb-controller/)
+- [AWS Node Termination Handler](/docs-preview/pr-preview/pr-1/extensions/models/aws-node-termination-handler-2/)
+- [Azure Active Directory (AAD)](/docs-preview/pr-preview/pr-1/extensions/models/aad-pod-identity/)
+- [Azure Compute](/docs-preview/pr-preview/pr-1/extensions/models/azure-compute/)
+- [Azure Container Instance](/docs-preview/pr-preview/pr-1/extensions/models/azure-container-instance/)
+- [Azure Container Registry](/docs-preview/pr-preview/pr-1/extensions/models/azure-container-registry/)
+- [Azure Container Service](/docs-preview/pr-preview/pr-1/extensions/models/azure-container-service/)
+- [Azure Data Factory](/docs-preview/pr-preview/pr-1/extensions/models/azure-data-factory/)
+- [Azure Data Protection](/docs-preview/pr-preview/pr-1/extensions/models/azure-data-protection/)
+- [Azure Orkestra](/docs-preview/pr-preview/pr-1/extensions/models/azureorkestra/)
+- [Azure Red Hat OpenShift](/docs-preview/pr-preview/pr-1/extensions/models/azure-red-hat-openshift/)
+- [Azure Resources](/docs-preview/pr-preview/pr-1/extensions/models/azure-resources/)
+- [Capsule Proxy](/docs-preview/pr-preview/pr-1/extensions/models/capsule-proxy/)
+- [cert-manager](/docs-preview/pr-preview/pr-1/extensions/models/cert-manager/)
+- [Cloud Custodian](/docs-preview/pr-preview/pr-1/extensions/models/cloud-custodian/)
+- [Curiefense](/docs-preview/pr-preview/pr-1/extensions/models/curiefense/)
+- [Devstream](/docs-preview/pr-preview/pr-1/extensions/models/devstream/)
+- [Dex](/docs-preview/pr-preview/pr-1/extensions/models/dex/)
+- [Dragonfly](/docs-preview/pr-preview/pr-1/extensions/models/dragonfly/)
+- [EDP Argocd Operator](/docs-preview/pr-preview/pr-1/extensions/models/edp-argocd-operator/)
+- [EDP Component Operator](/docs-preview/pr-preview/pr-1/extensions/models/edp-component-operator/)
+- [EDP Install](/docs-preview/pr-preview/pr-1/extensions/models/edp-install/)
+- [EPAM Delivery Platform](/docs-preview/pr-preview/pr-1/extensions/models/admin-console-operator/)
+- [External Secrets Operator](/docs-preview/pr-preview/pr-1/extensions/models/external-secrets-operator/)
+- [Falco](/docs-preview/pr-preview/pr-1/extensions/models/falco/)
+- [Flyte Sandbox](/docs-preview/pr-preview/pr-1/extensions/models/flyte-sandbox/)
+- [Harbor Operator](/docs-preview/pr-preview/pr-1/extensions/models/harbor-operator/)
+- [Hexa](/docs-preview/pr-preview/pr-1/extensions/models/hexa/)
+- [Identity Manager](/docs-preview/pr-preview/pr-1/extensions/models/identity-manager/)
+- [in-toto](/docs-preview/pr-preview/pr-1/extensions/models/in-toto/)
+- [Jfrog Distribution](/docs-preview/pr-preview/pr-1/extensions/models/distribution/)
+- [Karpenter](/docs-preview/pr-preview/pr-1/extensions/models/karpenter/)
+- [Keylime](/docs-preview/pr-preview/pr-1/extensions/models/keylime/)
+- [Kubedl](/docs-preview/pr-preview/pr-1/extensions/models/kubedl/)
+- [Kubeform Provider AWS](/docs-preview/pr-preview/pr-1/extensions/models/kubeform-provider-aws/)
+- [Kubegems](/docs-preview/pr-preview/pr-1/extensions/models/kubegems/)
+- [Kubegems Edge](/docs-preview/pr-preview/pr-1/extensions/models/kubegems-edge/)
+- [Kubegems Installer](/docs-preview/pr-preview/pr-1/extensions/models/kubegems-installer/)
+- [Kubegems Local](/docs-preview/pr-preview/pr-1/extensions/models/kubegems-local/)
+- [Kubegems Models](/docs-preview/pr-preview/pr-1/extensions/models/kubegems-models/)
+- [Kubernetes UI Server](/docs-preview/pr-preview/pr-1/extensions/models/kube-ui-server/)
+- [Kubeslice Worker](/docs-preview/pr-preview/pr-1/extensions/models/kubeslice-worker/)
+- [Kyverno Monitor](/docs-preview/pr-preview/pr-1/extensions/models/kyverno-monitor/)
+- [Kyverno Operator](/docs-preview/pr-preview/pr-1/extensions/models/kyverno-operator/)
+- [Notary](/docs-preview/pr-preview/pr-1/extensions/models/notary/)
+- [ondat-operator](/docs-preview/pr-preview/pr-1/extensions/models/ondat-operator/)
+- [Rook Ceph Cluster](/docs-preview/pr-preview/pr-1/extensions/models/rook-ceph-cluster/)
+- [supabase](/docs-preview/pr-preview/pr-1/extensions/models/supabase/)
+- [Superedge](/docs-preview/pr-preview/pr-1/extensions/models/superedge/)
+- [Teller](/docs-preview/pr-preview/pr-1/extensions/models/teller/)
+- [Tenant Operator](/docs-preview/pr-preview/pr-1/extensions/models/tenant-operator/)
+- [Terraform](/docs-preview/pr-preview/pr-1/extensions/models/terraform/)
+- [Tinkerbell](/docs-preview/pr-preview/pr-1/extensions/models/tinkerbell/)
+- [Tuf](/docs-preview/pr-preview/pr-1/extensions/models/tuf/)
+- [Vald Helm Operator](/docs-preview/pr-preview/pr-1/extensions/models/vald-helm-operator/)
+- [Vault Config Operator](/docs-preview/pr-preview/pr-1/extensions/models/vault-config-operator/)
+- [Vault Operator](/docs-preview/pr-preview/pr-1/extensions/models/vault-operator/)
+- [Vault Secrets](/docs-preview/pr-preview/pr-1/extensions/models/vault-secrets/)
